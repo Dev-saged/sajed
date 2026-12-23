@@ -4,7 +4,7 @@
 
 <!-- repomap:auto:start (tools/repomap.py — لا تعدّل يدوياً) -->
 ## Code index (auto)
-> 29 ملفاً · 8472 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
+> 29 ملفاً · 8477 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
 > الأكبر: package-lock.json 2585 · SetupForm.tsx 1176 · StoryBook.tsx 636 · gemini.ts 504 · CandyGame.tsx 405 · App.tsx 382 · index.html 315 · constants.ts 262
 
 ### ./
@@ -40,5 +40,5 @@
 - gemini.ts (504): getClient, safeGenerateContent, getArtStylePrompt, StoryGenerator, generateIllustration, regeneratePrompt, generateNameMeaning
 - pdf.ts (152): generatePDFBlob
 ### tools/
-- repomap.py (146): files, symbols, build, main
+- repomap.py (151): files, symbols, build, main
 <!-- repomap:auto:end -->
